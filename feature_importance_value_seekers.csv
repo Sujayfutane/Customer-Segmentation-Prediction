@@ -1,0 +1,7 @@
+Feature,Importance
+DBSCAN_Cluster,0.30700600840105624
+TotalCharges,0.26345132596515186
+MonthlyCharges,0.26057663070780984
+Tenure,0.16896603492598203
+Churn,0.0
+Hierarchical_Cluster,0.0

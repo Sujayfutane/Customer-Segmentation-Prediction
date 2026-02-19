@@ -1,0 +1,2 @@
+Segment,High_Risk_Customers,Estimated_Impact,Top_Features
+Value Seekers,23,11500,"['DBSCAN_Cluster', 'TotalCharges', 'MonthlyCharges', 'Tenure', 'Churn', 'Hierarchical_Cluster']"
